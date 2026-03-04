@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Image Decryption</title>
+<style>
+body{background:#020617;color:white;text-align:center;font-family:Arial;padding:30px}
+input,button{padding:10px;margin:10px;font-size:16px}
+canvas{border:2px solid #38bdf8;margin-top:20px}
+</style>
+</head>
+<body>
+
+<h1>🔓 Image Decryption Page</h1>
+
+<input type="password" id="password" placeholder="Enter same password"><br>
+<button onclick="decrypt()">Decrypt</button><br>
+
+<canvas id="canvas"></canvas><br>
+<button onclick="download()">Download Image</button><br>
+<a href="encrypt.html">⬅ Back to Encryption Page</a>
+
+<script src="crypto.js"></script>
+</body>
+</html>
